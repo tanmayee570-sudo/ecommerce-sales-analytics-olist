@@ -30,3 +30,11 @@ Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly), SQL
 
 ## Data Source
 [Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/olistbr/brazilian-ecommerce) (Kaggle)
+
+## Data Structure
+
+The Olist dataset is split across multiple related tables (orders, customers, 
+payments, reviews, products, sellers). Below is the entity relationship diagram 
+showing how these tables connect, which guided how the data was combined and cleaned.
+
+![ER Diagram](er_diagram.png)
