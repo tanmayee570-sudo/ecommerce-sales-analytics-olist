@@ -25,8 +25,8 @@ Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly), SQL
    communicate findings
 
 ## Sample Visuals
-![Delivery time vs satisfaction](images/delivery_vs_satisfaction.png)
-![Revenue by RFM segment](images/rfm_segments.png)
+![Top Categories](02_top_categories.png)
+![Monthly Revenue ](01_monthly_revenue.png)
 
 ## Data Source
 [Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/olistbr/brazilian-ecommerce) (Kaggle)
